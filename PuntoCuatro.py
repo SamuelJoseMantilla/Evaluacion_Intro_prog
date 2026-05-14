@@ -25,4 +25,4 @@ ciudadCinco = input('Ingrese la quinta ciudad: ')
 ciudad += ciudadCinco , ciudadCuatro , ciudadTres , ciudadDos , ciudadUno
                   
 if leer_promedio(ciudad):
-    print
+    print   
